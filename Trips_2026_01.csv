@@ -1,0 +1,63 @@
+TripID,TripDate,RouteCode,Region,Driver,Passengers,Revenue,Notes
+T0001,2026-01-01,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Fatima Khan,296,888,
+T0002,2026-01-01,SchoolBus-School North,Al Khor,Rahul Nair,75,750,ok
+T0003,2026-01-02,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Rahul Nair,299,897,checked
+T0004,2026-01-02,KarwaTaxi-Taxi Zone Doha,Doha,Aisha Noor,27,449,
+T0005,2026-01-03,Metrolink-M201 Al Rayyan Link,Al Rayyan,Maria Santos,281,562,
+T0006,2026-01-03,KarwaTaxi-Taxi Zone Doha,Dhoha,Rahul Nair,32,538,checked
+T0007,2026-01-04,PublicBus-101 Doha - Al Wakrah,Al Wakrah,John Mathew,263,789,
+T0008,2026-01-04,Metrolink-M201 Al Rayyan Link,Al Rayyan,Maria Santos,252,504,
+T0009,2026-01-05,KarwaTaxi-Taxi Zone Doha,Doha,Aisha Noor,27,573,
+T0010,2026-01-05,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Maria Santos,445,1335,
+T0011,2026-01-06,KarwaTaxi-Taxi Zone Lusail,Lusail,Aisha Noor,27,589,ok
+T0012,2026-01-06,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Rahul Nair,311,933,ok
+T0013,2026-01-07,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Fatima Khan,222,666,
+T0014,2026-01-07,Metrolink-M110 Lusail QNB,Lusail,Rahul Nair,392,784,ok
+T0015,2026-01-08,Metrolink-M110 Lusail QNB,Lusail,Maria Santos,289,578,ok
+T0016,2026-01-08,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Omar Hassan,440,1320,
+T0017,2026-01-09,SchoolBus-School North,Al Khor,Omar Hassan,96,960,
+T0018,2026-01-09,KarwaTaxi-Taxi Zone Doha,Dhoha,Ahmed Ali,37,719,checked
+T0019,2026-01-10,Metrolink-M305 Wakrah Feeder,Al Wakrah,Salim Yusuf,239,478,checked
+T0020,2026-01-10,KarwaTaxi-Taxi Zone Doha,Dhoha,Rahul Nair,38,855,checked
+T0021,2026-01-11,PublicBus-104 Doha - Al Khor,Al Khor,Salim Yusuf,354,1062,
+T0022,2026-01-11,PublicBus-108 Lusail Loop,Lusail,Rahul Nair,365,1095,ok
+T0023,2026-01-12,PublicBus-108 Lusail Loop,Lusail,Maria Santos,392,1176,
+T0024,2026-01-12,Metrolink-M110 Lusail QNB,Lusail,Rahul Nair,272,544,ok
+T0025,2026-01-13,KarwaTaxi-Taxi Zone Lusail,Lusail,Maria Santos,37,708,ok
+T0026,2026-01-13,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Fatima Khan,264,792,
+T0027,2026-01-14,KarwaTaxi-Taxi Zone Lusail,Lusail,Omar Hassan,40,803,ok
+T0028,2026-01-14,KarwaTaxi-Taxi Zone Doha,Dhoha,Omar Hassan,23,380,
+T0029,2026-01-15,SchoolBus-School South,Al Wakrah,Omar Hassan,180,1800,
+T0030,2026-01-15,SchoolBus-School North,Al Khor,Ahmed Ali,126,1260,ok
+T0031,2026-01-16,SchoolBus-School South,Al Wakrah,John Mathew,138,1380,
+T0032,2026-01-16,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Rahul Nair,373,1119,
+T0033,2026-01-17,PublicBus-104 Doha - Al Khor,Al Khor,Omar Hassan,313,939,
+T0034,2026-01-17,Metrolink-M305 Wakrah Feeder,Al Wakrah,Salim Yusuf,256,512,
+T0035,2026-01-18,Metrolink-M201 Al Rayyan Link,Al Rayyan,Omar Hassan,360,720,
+T0036,2026-01-18,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Ahmed Ali,324,972,checked
+T0037,2026-01-19,PublicBus-108 Lusail Loop,Lusail,Salim Yusuf,369,1107,ok
+T0038,2026-01-19,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Fatima Khan,212,636,checked
+T0039,2026-01-20,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Omar Hassan,325,975,
+T0040,2026-01-20,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Fatima Khan,310,930,checked
+T0041,2026-01-21,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Rahul Nair,285,855,
+T0042,2026-01-21,SchoolBus-School North,Al Khor,Fatima Khan,112,1120,
+T0043,2026-01-22,SchoolBus-School North,Al Khor,Fatima Khan,176,1760,
+T0044,2026-01-22,PublicBus-104 Doha - Al Khor,Al Khor,Ahmed Ali,310,930,checked
+T0045,2026-01-23,KarwaTaxi-Taxi Zone Doha,Dhoha,Fatima Khan,44,785,
+T0046,2026-01-23,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Rahul Nair,210,630,
+T0047,2026-01-24,KarwaTaxi-Taxi Zone Airport,Doha,Salim Yusuf,30,771,
+T0048,2026-01-24,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Maria Santos,316,948,
+T0049,2026-01-25,PublicBus-102 Doha - Al Rayyan,Al Rayyan,Salim Yusuf,297,891,
+T0050,2026-01-25,SchoolBus-School North,Al Khor,Ahmed Ali,78,780,checked
+T0051,2026-01-26,PublicBus-104 Doha - Al Khor,Al Khor,Omar Hassan,236,708,
+T0052,2026-01-26,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Ahmed Ali,433,1299,
+T0053,2026-01-27,PublicBus-104 Doha - Al Khor,Al Khor,Rahul Nair,295,885,
+T0054,2026-01-27,PublicBus-101 Doha - Al Wakrah,Al Wakrah,Maria Santos,364,1092,
+T0055,2026-01-28,PublicBus-101 Doha - Al Wakrah,Al Wakrah,John Mathew,340,1020,ok
+T0056,2026-01-28,SchoolBus-School North,Al Khor,Salim Yusuf,77,770,
+T0057,2026-01-29,Metrolink-M305 Wakrah Feeder,Al Wakrah,Salim Yusuf,272,544,ok
+T0058,2026-01-29,Limousine-Limo Hotels,Doha,Fatima Khan,8,550,checked
+T0059,2026-01-30,PublicBus-108 Lusail Loop,Lusail,Salim Yusuf,375,1125,
+T0060,2026-01-30,PublicBus-108 Lusail Loop,Lusail,John Mathew,227,681,
+T0061,2026-01-31,PublicBus-104 Doha - Al Khor,Al Khor,Aisha Noor,229,687,ok
+T0062,2026-01-31,PublicBus-104 Doha - Al Khor,Al Khor,Ahmed Ali,358,1074,
